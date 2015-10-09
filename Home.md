@@ -5,7 +5,7 @@ We'd like to track the effect of the Hack Week! If you have any tangible outputs
 
 ## Released Code
 - [Nestle: Nested sampling in Python](http://kbarbary.github.io/nestle/) Kyle Barbary ([repo](http://github.com/kbarbary/nestle))
-- [gatspy: General tools for Astronomical Time Series in Python](http://astroml.org/gatspy/) (Jake VanderPlas)
+- [gatspy: General tools for Astronomical Time Series in Python](http://astroml.org/gatspy/) Jake VanderPlas ([repo](http://github.com/astroML/gatspy))
 
 ## Peer-reviewed Papers
 - [Periodograms for Multiband Astronomical Time Series](http://iopscience.iop.org/article/10.1088/0004-637X/812/1/18/meta) Jake VanderPlas & Zeljko Ivezic (see also [paper repo](http://jakevdp.github.io/multiband_LS/) and the [gatspy code](http://astroml.org/gatspy/))
