@@ -15,5 +15,6 @@ We'd like to track the effect of the Hack Week! If you have any tangible outputs
 
 ## Conference Workshops
 - [Bayesian Methods in Astronomy: Hands-on Statistics (AAS227)](http://aas.org/meetings/aas227/events#workshops) (Jake VanderPlas)
+- [ESAC Data Analysis and Statistics Workshop 2014](http://www.cosmos.esa.int/web/esac-science-faculty/esac-statistics-workshop-2014) (Jake VanderPlas)
 
 ## Other
