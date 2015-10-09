@@ -13,7 +13,8 @@ We'd like to track the effect of the Hack Week! If you have any tangible outputs
 ## University Courses
 - [Astr 599, 2014](http://www.astro.washington.edu/users/vanderplas/Astr599_2014/) (Jake VanderPlas)
 
-## Conference Workshops
+## Conferences & Workshops
+- [Computing the Universe 2015](http://bccp.berkeley.edu/workshops/ctu-2015/) (Oliver Zahn – workshop inspired by AstroHackWeek 2014)
 - [Bayesian Methods in Astronomy: Hands-on Statistics (AAS227)](http://aas.org/meetings/aas227/events#workshops) (Jake VanderPlas)
 - [ESAC Data Analysis and Statistics Workshop 2014](http://www.cosmos.esa.int/web/esac-science-faculty/esac-statistics-workshop-2014) (Jake VanderPlas)
 
