@@ -3,7 +3,7 @@
 We'd like to track the effect of the Hack Week! If you have any tangible outputs (released code packages, published papers, university courses, conference workshops, etc.) which were inspired or informed by your participation at AstroHackWeek, please add them to the list here!
 
 
-## Released Code
+## Code Releases & Contributions
 - [Nestle: Nested sampling in Python](http://kbarbary.github.io/nestle/) Kyle Barbary ([repo](http://github.com/kbarbary/nestle))
 - [gatspy: General tools for Astronomical Time Series in Python](http://astroml.org/gatspy/) Jake VanderPlas ([repo](http://github.com/astroML/gatspy))
 
