@@ -1,7 +1,19 @@
-List of Projects Coming from AstroHackWeek
-==========================================
+# List of Projects Coming from AstroHackWeek
 
-We'd like to track the effect of the Hack Week! If you have any research outputs (published papers, code, blog posts, etc.) which came out of the hack week, please add them to the list below:
+We'd like to track the effect of the Hack Week! If you have any tangible outputs (released code packages, published papers, university courses, conference workshops, etc.) which were inspired or informed by your participation at AstroHackWeek, please add them to the list here!
 
-- [Periodograms for Multiband Astronomical Time Series](http://iopscience.iop.org/article/10.1088/0004-637X/812/1/18/meta) Jake VanderPlas & Zeljko Ivezic (see also [paper repo](http://jakevdp.github.io/multiband_LS/) and the [gatspy code](http://astroml.org/gatspy/))
+
+## Released Code
 - [Nestle: Nested sampling in Python](http://kbarbary.github.io/nestle/) Kyle Barbary ([repo](http://github.com/kbarbary/nestle))
+- [gatspy: General tools for Astronomical Time Series in Python](http://astroml.org/gatspy/) (Jake VanderPlas)
+
+## Peer-reviewed Papers
+- [Periodograms for Multiband Astronomical Time Series](http://iopscience.iop.org/article/10.1088/0004-637X/812/1/18/meta) Jake VanderPlas & Zeljko Ivezic (see also [paper repo](http://jakevdp.github.io/multiband_LS/) and the [gatspy code](http://astroml.org/gatspy/))
+
+## University Courses
+- [Astr 599, 2014](http://www.astro.washington.edu/users/vanderplas/Astr599_2014/) (Jake VanderPlas)
+
+## Conference Workshops
+- [Bayesian Methods in Astronomy: Hands-on Statistics (AAS227)](http://aas.org/meetings/aas227/events#workshops) (Jake VanderPlas)
+
+## Other
